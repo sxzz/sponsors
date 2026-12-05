@@ -272,14 +272,6 @@
     "org": false
   },
   {
-    "name": "Masanori Doizaki",
-    "login": "mdoi2",
-    "avatar": "https://avatars.githubusercontent.com/u/6340506?u=4c580429146b659db663212a7555b4af80fde31d&v=4",
-    "amount": 4,
-    "link": "https://github.com/mdoi2",
-    "org": false
-  },
-  {
     "name": "Aipa",
     "login": "aipacommander",
     "avatar": "https://avatars.githubusercontent.com/u/6161879?u=4d754f614206bc9a2925faf9b59cda832079708d&v=4",
@@ -378,7 +370,7 @@
   {
     "name": "Yongqi (Ari) He",
     "login": "heyq02",
-    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=5f210857c1de585ca450a3415e039ff36f3422d2&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=44b2751ff517b3af53a48e97294d8d042da66357&v=4",
     "amount": -1,
     "link": "https://github.com/heyq02",
     "org": false
@@ -541,6 +533,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/1885868?u=e97f6851f6b51687f628ae94d8700895309b3c68&v=4",
     "amount": -1,
     "link": "https://github.com/mbokil",
+    "org": false
+  },
+  {
+    "name": "Masanori Doizaki",
+    "login": "mdoi2",
+    "avatar": "https://avatars.githubusercontent.com/u/6340506?u=4c580429146b659db663212a7555b4af80fde31d&v=4",
+    "amount": -1,
+    "link": "https://github.com/mdoi2",
     "org": false
   },
   {
