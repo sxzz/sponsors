@@ -24,14 +24,6 @@
     "org": true
   },
   {
-    "name": null,
-    "login": "Dunqing",
-    "avatar": "https://avatars.githubusercontent.com/u/29533304?u=f1db4c35ad5a654e64f5e5a60a82726135b61040&v=4",
-    "amount": 64,
-    "link": "https://github.com/Dunqing",
-    "org": false
-  },
-  {
     "name": "RTVision",
     "login": "RTVision",
     "avatar": "https://avatars.githubusercontent.com/u/8292810?v=4",
@@ -352,6 +344,14 @@
     "org": false
   },
   {
+    "name": null,
+    "login": "Dunqing",
+    "avatar": "https://avatars.githubusercontent.com/u/29533304?u=f1db4c35ad5a654e64f5e5a60a82726135b61040&v=4",
+    "amount": -1,
+    "link": "https://github.com/Dunqing",
+    "org": false
+  },
+  {
     "name": "Roman",
     "login": "gameroman",
     "avatar": "https://avatars.githubusercontent.com/u/121314722?v=4",
@@ -370,7 +370,7 @@
   {
     "name": "Yongqi (Ari) He",
     "login": "heyq02",
-    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=8d0eb188d97bbec511f8363efb0f394314862be1&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=16f6479f2e7bb9ebb9e124932563b23c1f26b4c7&v=4",
     "amount": -1,
     "link": "https://github.com/heyq02",
     "org": false
