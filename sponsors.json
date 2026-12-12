@@ -96,14 +96,6 @@
     "org": false
   },
   {
-    "name": "Magren",
-    "login": "Magren0321",
-    "avatar": "https://avatars.githubusercontent.com/u/44224328?u=84efd5c766f29d97ec4654ed2281d0fa492f453c&v=4",
-    "amount": 10,
-    "link": "https://github.com/Magren0321",
-    "org": false
-  },
-  {
     "name": "Bonjour!",
     "login": "StartLinks",
     "avatar": "https://avatars.githubusercontent.com/u/178704662?v=4",
@@ -1509,6 +1501,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/5460365?u=193a884f3e54ad03603906cb80b9adeb84cd02b6&v=4",
     "amount": -1,
     "link": "https://github.com/DannyFeliz",
+    "org": false
+  },
+  {
+    "name": "Magren",
+    "login": "Magren0321",
+    "avatar": "https://avatars.githubusercontent.com/u/44224328?u=84efd5c766f29d97ec4654ed2281d0fa492f453c&v=4",
+    "amount": -1,
+    "link": "https://github.com/Magren0321",
     "org": false
   },
   {
