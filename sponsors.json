@@ -128,14 +128,6 @@
     "org": false
   },
   {
-    "name": "kazuya kawaguchi",
-    "login": "kazupon",
-    "avatar": "https://avatars.githubusercontent.com/u/72989?u=e94812d5ec2c5e9a588a1133cd4e545636935563&v=4",
-    "amount": 8,
-    "link": "https://github.com/kazupon",
-    "org": false
-  },
-  {
     "name": "Linbudu",
     "login": "linbudu599",
     "avatar": "https://avatars.githubusercontent.com/u/48507806?u=0a72856baa6c021a32d6ef0639412a838108ed91&v=4",
@@ -261,6 +253,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/6161879?u=4d754f614206bc9a2925faf9b59cda832079708d&v=4",
     "amount": 4,
     "link": "https://github.com/aipacommander",
+    "org": false
+  },
+  {
+    "name": "kazuya kawaguchi",
+    "login": "kazupon",
+    "avatar": "https://avatars.githubusercontent.com/u/72989?u=e94812d5ec2c5e9a588a1133cd4e545636935563&v=4",
+    "amount": 4,
+    "link": "https://github.com/kazupon",
     "org": false
   },
   {
