@@ -16,14 +16,6 @@
     "org": true
   },
   {
-    "name": "Kraken Tech",
-    "login": "kraken-tech",
-    "avatar": "https://avatars.githubusercontent.com/u/105941848?v=4",
-    "amount": 256,
-    "link": "https://github.com/kraken-tech",
-    "org": true
-  },
-  {
     "name": "RTVision",
     "login": "RTVision",
     "avatar": "https://avatars.githubusercontent.com/u/8292810?v=4",
@@ -390,6 +382,14 @@
     "amount": -1,
     "link": "https://github.com/gengjiawen",
     "org": false
+  },
+  {
+    "name": "Kraken Tech",
+    "login": "kraken-tech",
+    "avatar": "https://avatars.githubusercontent.com/u/105941848?v=4",
+    "amount": -1,
+    "link": "https://github.com/kraken-tech",
+    "org": true
   },
   {
     "name": "Jan T. Sott",
@@ -1506,7 +1506,7 @@
   {
     "name": "Magren",
     "login": "Magren0321",
-    "avatar": "https://avatars.githubusercontent.com/u/44224328?u=84efd5c766f29d97ec4654ed2281d0fa492f453c&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/44224328?u=0e7a2d3c46f9a01e9d5a1e262aaa8646f580b4a5&v=4",
     "amount": -1,
     "link": "https://github.com/Magren0321",
     "org": false
